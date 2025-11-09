@@ -1,0 +1,22 @@
+----- Circular Queue Menu -----
+1. Insert an Element
+2. Delete an Element
+3. Check Overflow/Underflow
+4. Display Queue
+5. Exit
+Enter your choice: 1
+Enter a character to insert: A
+Inserted: A
+
+Enter your choice: 1
+Enter a character to insert: B
+Inserted: B
+
+Enter your choice: 4
+Circular Queue Elements: A B
+
+Enter your choice: 2
+Deleted: A
+
+Enter your choice: 3
+Queue is neither Full nor Empty
